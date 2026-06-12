@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokédex Pokémon</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="kanto">
+
+    <header>
+
+        <img class="logo" src="https://raw.githubusercontent.com/PokeAPI/media/master/logo/pokeapi_256.png"
+            alt="Logo Pokémon">
+
+        <h1>Pokédex Pokémon</h1>
+
+        <select id="generacion">
+
+            <option value="1">Kanto</option>
+            <option value="2">Johto</option>
+            <option value="3">Hoenn</option>
+            <option value="4">Sinnoh</option>
+            <option value="5">Unova</option>
+            <option value="6">Kalos</option>
+            <option value="7">Alola</option>
+            <option value="8">Galar</option>
+            <option value="9">Paldea</option>
+
+        </select>
+
+        <input type="text" id="buscador" placeholder="Buscar Pokémon">
+
+    </header>
+
+    <main>
+
+        <section id="contenedor">
+
+        </section>
+
+    </main>
+
+
+    <!-- Modal -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-contenido">
+
+            <span id="cerrar">
+
+                &times;
+
+            </span>
+
+            <div id="detallePokemon">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Audio -->
+
+    <audio id="sonidoPokemon">
+
+    </audio>
+
+    <script src="script.js">
+
+    </script>
+
+</body>
+
+</html>
